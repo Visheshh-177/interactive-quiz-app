@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <div class="welcome-content">
+                <h1>🎯 Online Quiz Application</h1>
+                <p>Test your knowledge with our interactive quiz!</p>
+                <div class="quiz-info">
+                    <div class="info-item">
+                        <span class="icon">⏱️</span>
+                        <span>10 Questions</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">⏰</span>
+                        <span>30 seconds per question</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📊</span>
+                        <span>Instant feedback</span>
+                    </div>
+                </div>
+                <button id="start-quiz" class="btn btn-primary">Start Quiz</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-info">
+                    <span id="question-counter">Question 1 of 10</span>
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="timer-container">
+                    <div id="timer" class="timer">30</div>
+                    <span class="timer-label">seconds</span>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <h2 id="question-text">Loading question...</h2>
+                <div id="options-container" class="options-container">
+                    <!-- Options will be dynamically generated -->
+                </div>
+            </div>
+
+            <div class="quiz-controls">
+                <button id="next-question" class="btn btn-secondary" disabled>Next Question</button>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="results-content">
+                <h1>🎉 Quiz Complete!</h1>
+                <div class="score-display">
+                    <div class="score-circle">
+                        <span id="final-score">0</span>
+                        <span class="score-label">/ 10</span>
+                    </div>
+                    <div class="score-percentage">
+                        <span id="score-percentage">0%</span>
+                    </div>
+                </div>
+                
+                <div class="performance-message">
+                    <h3 id="performance-title">Great job!</h3>
+                    <p id="performance-description">You did well on this quiz!</p>
+                </div>
+
+                <div class="quiz-summary">
+                    <div class="summary-item">
+                        <span class="summary-label">Correct Answers:</span>
+                        <span id="correct-count" class="summary-value">0</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Incorrect Answers:</span>
+                        <span id="incorrect-count" class="summary-value">0</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Time Taken:</span>
+                        <span id="time-taken" class="summary-value">0:00</span>
+                    </div>
+                </div>
+
+                <div class="results-controls">
+                    <button id="restart-quiz" class="btn btn-primary">Take Quiz Again</button>
+                    <button id="review-answers" class="btn btn-secondary">Review Answers</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Review Screen -->
+        <div id="review-screen" class="screen">
+            <div class="review-content">
+                <h1>📝 Answer Review</h1>
+                <div id="review-questions" class="review-questions">
+                    <!-- Review content will be dynamically generated -->
+                </div>
+                <div class="review-controls">
+                    <button id="back-to-results" class="btn btn-secondary">Back to Results</button>
+                    <button id="new-quiz" class="btn btn-primary">New Quiz</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
